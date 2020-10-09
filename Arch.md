@@ -1,0 +1,25 @@
+* alpha
+* arc
+* arm
+* arm64
+* c6x
+* csky
+* h8300
+* hexagon
+* ia64
+* m68k
+* microblaze
+* mips
+* nds32
+* nios2
+* openriscv
+* parisc
+* powercpc
+* riscv
+* s390
+* sh 处理器又称 SuperH 处理器
+* sparc
+* um
+* unicore32
+* x86
+* xtensa
